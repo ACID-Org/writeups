@@ -18,7 +18,7 @@ O foco não é só chegar na flag: cada writeup explica o raciocínio, os erros 
 
 ### OWASP Juice Shop
 
-Resolução comentada dos desafios, organizada pelas categorias do OWASP Top 10. Status: **planejado**. Veja o [plano](juice-shop/).
+Resolução comentada dos desafios da versão v20.5.0, organizada pelas categorias do Score Board e relacionada ao OWASP Top 10. Status: **planejado**. Veja o [guia e o progresso](juice-shop/).
 
 ## Regras
 
@@ -36,7 +36,10 @@ writeups/
 │       ├── README.md
 │       └── img/
 └── juice-shop/
-    └── README.md
+    ├── README.md          # guia, versão de referência e progresso
+    ├── TEMPLATE.md        # modelo de writeup de desafio
+    ├── docker-compose.yml
+    └── <categoria>/<desafio>.md
 ```
 
 ## Como contribuir
