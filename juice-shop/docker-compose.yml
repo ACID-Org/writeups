@@ -1,0 +1,14 @@
+# OWASP Juice Shop para estudo local.
+# Versão fixada para que os writeups continuem batendo com a aplicação.
+# Uso: docker compose up -d   |   parar: docker compose down
+services:
+  juice-shop:
+    image: bkimminich/juice-shop:v20.5.0
+    container_name: juice-shop
+    ports:
+      # 127.0.0.1 deixa a aplicação vulnerável acessível só na sua máquina.
+      - "127.0.0.1:3000:3000"
+    # Opcional: libera os 18 desafios desativados no Docker (veja o README).
+    # Use só com a porta presa em 127.0.0.1.
+    # environment:
+    #   NODE_CONFIG: '{"challenges":{"safetyMode":"disabled"}}'
