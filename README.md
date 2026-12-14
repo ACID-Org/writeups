@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v2.webp" alt="ACID writeups: resoluções comentadas de laboratórios, em português" width="100%">
+  <img src="assets/banner-v3.webp" alt="ACID writeups: resoluções comentadas de laboratórios, em português" width="100%">
 </p>
 
 # ACID Writeups
