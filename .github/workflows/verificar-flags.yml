@@ -1,0 +1,25 @@
+name: Verificar flags
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  flags:
+    name: Nenhuma flag publicada
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Procurar flags do Hack The Box
+        run: |
+          # Flags de usuário e root do HTB são 32 caracteres hexadecimais; flags de desafio usam HTB{...}.
+          if grep -rInE --exclude-dir=.git --exclude-dir=.github '\b[0-9a-f]{32}\b|HTB\{[^*}]+\}' . ; then
+            echo "Possível flag encontrada. Mascare antes de publicar (ex.: HTB{****})."
+            exit 1
+          fi
+          echo "Nenhuma flag encontrada."
