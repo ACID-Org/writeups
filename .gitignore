@@ -1,0 +1,14 @@
+# Configurações de VPN dos laboratórios contêm chaves privadas: nunca versionar
+*.ovpn
+
+# Cofres de senha e credenciais
+*.kdbx
+.env
+.env.*
+
+# Arquivos de trabalho locais
+*.pcap
+*.pcapng
+nmap*.xml
+loot/
+.DS_Store
