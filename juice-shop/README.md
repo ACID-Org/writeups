@@ -50,7 +50,9 @@ Faça isso **somente** com a porta presa em `127.0.0.1` e em uma máquina de est
 
 ## Por onde começar
 
-O primeiro desafio é encontrar o **Score Board**, a página escondida que lista todos os desafios e o seu progresso. Depois, siga a ordem do tutorial oficial:
+O primeiro desafio é encontrar o **Score Board**, a página escondida que lista todos os desafios e o seu progresso. Para estudar com calma, siga a [trilha de estudo](TRILHA.md): 18 desafios de uma e duas estrelas, agrupados em 6 episódios, com o conceito de cada um e a primeira dica oficial, sem soluções.
+
+A ordem do tutorial oficial do Juice Shop é esta:
 
 | Ordem | Desafio | Categoria | Dificuldade | Observação |
 |---|---|---|---|---|
@@ -95,6 +97,7 @@ As categorias são as do Score Board do Juice Shop. Cada writeup indica também 
 juice-shop/
 ├── README.md
 ├── TEMPLATE.md            # modelo de writeup de desafio
+├── TRILHA.md              # trilha de estudo dos primeiros desafios
 ├── docker-compose.yml
 └── <categoria>/           # ex.: injection/, broken-access-control/
     └── <desafio>.md       # ex.: login-admin.md
