@@ -1,0 +1,16 @@
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "ci"
+  # Atualiza a versão fixada do Juice Shop apenas como aviso: revise antes de aceitar,
+  # pois os writeups dependem da versão exata.
+  - package-ecosystem: "docker-compose"
+    directory: "/juice-shop"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "chore"
